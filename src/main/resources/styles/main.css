@@ -1,0 +1,271 @@
+.app-root {
+    -fx-background-color: linear-gradient(to bottom, #f4f7fb 0%, #edf3f9 100%);
+    -fx-font-family: "Microsoft YaHei UI", "Segoe UI", sans-serif;
+}
+
+.app-header {
+    -fx-background-color: rgba(255, 255, 255, 0.94);
+    -fx-background-radius: 22;
+    -fx-border-color: #d9e2ec;
+    -fx-border-radius: 22;
+    -fx-padding: 18 24;
+    -fx-effect: dropshadow(gaussian, rgba(16, 42, 67, 0.12), 24, 0.18, 0, 10);
+}
+
+.brand-block {
+    -fx-spacing: 2;
+}
+
+.header-eyebrow {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #486581;
+    -fx-letter-spacing: 1.2px;
+}
+
+.header-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #102a43;
+}
+
+.header-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #52606d;
+}
+
+.user-chip {
+    -fx-background-color: linear-gradient(to right, #123b63, #0f4c81);
+    -fx-background-radius: 999;
+    -fx-padding: 8 14;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.status-bar {
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-background-radius: 16;
+    -fx-border-color: #d9e2ec;
+    -fx-border-radius: 16;
+    -fx-padding: 10 14;
+}
+
+.status-label {
+    -fx-text-fill: #334e68;
+    -fx-font-size: 12px;
+}
+
+.auth-shell {
+    -fx-background-color: linear-gradient(to bottom right, #eaf2f8, #f8fbff);
+}
+
+.auth-card {
+    -fx-background-color: rgba(255, 255, 255, 0.97);
+    -fx-background-radius: 22;
+    -fx-border-color: rgba(15, 76, 129, 0.12);
+    -fx-border-radius: 22;
+    -fx-effect: dropshadow(gaussian, rgba(16, 42, 67, 0.18), 28, 0.18, 0, 12);
+}
+
+.auth-eyebrow {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5b7083;
+}
+
+.auth-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #102a43;
+}
+
+.auth-description {
+    -fx-font-size: 13px;
+    -fx-text-fill: #52606d;
+}
+
+.auth-feedback {
+    -fx-text-fill: #b42318;
+    -fx-font-size: 12px;
+}
+
+.auth-hint {
+    -fx-text-fill: #486581;
+    -fx-font-size: 12px;
+}
+
+.tab-canvas {
+    -fx-spacing: 16;
+    -fx-padding: 4 0 0 0;
+}
+
+.panel-card {
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-padding: 18 20;
+    -fx-effect: dropshadow(gaussian, rgba(16, 42, 67, 0.08), 20, 0.12, 0, 8);
+}
+
+.editor-card {
+    -fx-background-color: linear-gradient(to bottom right, #fff7ed, #fffdf8);
+    -fx-border-color: #f7c58a;
+}
+
+.viewer-card {
+    -fx-background-color: linear-gradient(to bottom right, #ffffff, #f7fbff);
+    -fx-border-color: #bfd3ea;
+}
+
+.panel-eyebrow {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7c5e10;
+}
+
+.viewer-card .panel-eyebrow {
+    -fx-text-fill: #1f5f8b;
+}
+
+.panel-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #102a43;
+}
+
+.panel-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #52606d;
+}
+
+.form-row {
+    -fx-alignment: center-left;
+}
+
+.form-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #243b53;
+}
+
+.text-field,
+.password-field,
+.combo-box,
+.text-area {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12;
+    -fx-border-color: #d9e2ec;
+    -fx-border-radius: 12;
+    -fx-padding: 8 12;
+}
+
+.text-area .content {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #243b53;
+}
+
+.button {
+    -fx-background-color: #eef4fb;
+    -fx-border-color: #c3d4e6;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-text-fill: #164e78;
+    -fx-font-weight: bold;
+    -fx-padding: 8 14;
+}
+
+.button:hover {
+    -fx-background-color: #e2edf8;
+}
+
+.button.primary-button {
+    -fx-background-color: linear-gradient(to right, #0f4c81, #13619f);
+    -fx-border-color: transparent;
+    -fx-text-fill: white;
+}
+
+.button.primary-button:hover {
+    -fx-background-color: linear-gradient(to right, #0d426f, #11548a);
+}
+
+.button.secondary-button {
+    -fx-background-color: #f8fbff;
+    -fx-text-fill: #24527a;
+}
+
+.button.toolbar-action {
+    -fx-padding: 8 16;
+}
+
+.app-tabs > .tab-header-area {
+    -fx-padding: 0 0 6 0;
+}
+
+.app-tabs > .tab-header-area > .tab-header-background {
+    -fx-background-color: transparent;
+}
+
+.app-tabs > .tab-header-area .tab {
+    -fx-background-color: rgba(255, 255, 255, 0.72);
+    -fx-background-radius: 16 16 0 0;
+    -fx-padding: 10 18;
+}
+
+.app-tabs > .tab-header-area .tab:selected {
+    -fx-background-color: rgba(255, 255, 255, 0.96);
+}
+
+.app-tabs > .tab-header-area .tab-label {
+    -fx-text-fill: #334e68;
+    -fx-font-weight: bold;
+}
+
+.app-tabs > .tab-content-area {
+    -fx-background-color: transparent;
+    -fx-padding: 10 0 0 0;
+}
+
+.data-table {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.data-table .column-header-background {
+    -fx-background-color: #eaf2fb;
+    -fx-background-radius: 14 14 0 0;
+    -fx-padding: 6;
+}
+
+.data-table .column-header,
+.data-table .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-size: 38;
+}
+
+.data-table .column-header .label {
+    -fx-text-fill: #1f3a56;
+    -fx-font-weight: bold;
+}
+
+.data-table .table-row-cell {
+    -fx-background-color: rgba(255, 255, 255, 0.94);
+    -fx-table-cell-border-color: transparent;
+}
+
+.data-table .table-row-cell:odd {
+    -fx-background-color: rgba(246, 250, 255, 0.96);
+}
+
+.data-table .table-row-cell:filled:selected {
+    -fx-background-color: #d9ebfb;
+}
+
+.data-table .table-cell {
+    -fx-text-fill: #102a43;
+    -fx-border-color: transparent transparent rgba(217, 226, 236, 0.75) transparent;
+    -fx-padding: 10 8;
+}
